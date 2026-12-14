@@ -24,9 +24,11 @@ All of this context comes together in the **3-Minute Story**, a concise spoken p
 
 *Begin with the **Who** and the operational reality: the local company's Director of Supply Chain, supporting analysts/engineers, and consulting leadership confronting multi-week to multi-month delays between when freight moves and when carrier invoices arrive. Build the **What** around financial tension: when invoices lag behind shipments across air, ocean, truck, and parcel lanes, monthly accruals and divisional budgets rely on guesswork rather than evidence. Close with the **How**: by measuring invoice delay distributions, surfacing seasonal and mode-level cost trends, and establishing a repeatable estimation and forecasting workflow, the team can close visibility gaps and budget with confidence.*
 
-To carry that 3-minute narrative into a visual presentation, the **Storyboard** follows a simple progression: set up the invoicing lag problem and big idea, show where volume and spend sit across sites, regions, and modes, dig into how long invoices take to arrive and how costs move over time, and land on what a useful forecast and working solution look like. One adjustment from feedback that really stuck with me is leaning harder into **trends over time** rather than relying mostly on static comparison bars—because the heart of this problem is timing and lag, how delay and spend shift over time has to carry a big share of the visual story
+To carry that 3-minute narrative into a visual presentation, the **Storyboard** follows a simple progression: set up the invoicing lag problem and big idea, show where volume and spend sit across sites, regions, and modes, dig into how long invoices take to arrive and how costs move over time, and land on what a useful forecast and working solution look like. One adjustment from feedback that really stuck with me is leaning harder into **trends over time** rather than relying mostly on static comparison bars—because the heart of this problem is timing and lag, how delay and spend shift over time has to carry a big share of the visual story.
 
-Ultimately, the story defines **success** in practical, measurable terms: supply chain and finance leaders can see where invoice delays and cost swings are happening, make realistic estimates and forecasts for upcoming periods rather than flying blind, and back those numbers up with clear definitions and cleaner data habits going forward
+![Assignment 1 Storyboard](assets/Storyboard.jpeg)
+
+Ultimately, the story defines **success** in practical, measurable terms: supply chain and finance leaders can see where invoice delays and cost swings are happening, make realistic estimates and forecasts for upcoming periods rather than flying blind, and back those numbers up with clear definitions and cleaner data habits going forward.
 
 ---
 
@@ -34,7 +36,7 @@ Ultimately, the story defines **success** in practical, measurable terms: supply
 
 Once the context and narrative were established in Assignment 1, the project moved into data exploration and interactive reporting:
 
-* **Assignment 2 (`Assignment 2/notebooks/assignment_2.ipynb`):**
+* **Assignment 2 (`notebooks/assignment_2.ipynb`):**
   * Evaluates dataset alignment with Assignment 1 expectations, anticipated data challenges (such as date parsing, missing/unknown values, and skew/outliers), and mitigation strategies.
   * Uses `plotnine` (grammar of graphics) in Python to examine task counts by manufacturing site and region, most-used modes, `delay` (`invoice_date` minus `shipping_date` after datetime conversion) across regions, sites, and modes, delay vs. `usda_invoice_amount`, and invoice time series via resampling/grouping and small multiples.
   * Produces **"before" and "after" visuals** for Questions 2–5 with class-aligned refinements and saves refined figures to `plots/`.
