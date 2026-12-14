@@ -1,0 +1,12 @@
+﻿mode_original,mode
+less_truck_load,Less than Truckload
+std_air,Standard Air
+full_container_load,Full Container Load
+exp_air,Expedited Air
+truck_load,Truck Load
+less_container_load,Less than Container Load
+parcel_grund,Parcel Ground
+other,Other
+parcel_air,Parcel Air
+Unknown,Unknown
+NA,Unknown
